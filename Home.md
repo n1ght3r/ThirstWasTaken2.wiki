@@ -1,1 +1,1 @@
-[ThirstWasTaken2 documentation](https://nighterezi.github.io/ThirstWasTaken2/)
+[ThirstWasTaken2 documentation](https://n1ght3r.github.io/ThirstWasTaken2/)
